@@ -1,6 +1,6 @@
 {
   "projects": {
-    "default": "smartattendancereminder",
+    "default": "clement-and-co-4cd3c",
     "staging": "clement-and-co-staging",
     "prod": "clement-and-co-prod"
   }
